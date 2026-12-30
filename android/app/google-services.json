@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322116618117",
+    "project_id": "smart-parking-management-9c9fe",
+    "storage_bucket": "smart-parking-management-9c9fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322116618117:android:852998614fcca9d0cc66ec",
+        "android_client_info": {
+          "package_name": "com.example.smart_parking_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQvWWQrDEb_cUxH1unkTDF9GjsSHyTmuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
